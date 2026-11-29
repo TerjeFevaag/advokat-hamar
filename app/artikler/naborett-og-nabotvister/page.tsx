@@ -81,7 +81,7 @@ export default function ArtikkelNaborett() {
                 <Link href="/advokat-privat/eiendom/naborett" className="flex-1 bg-white/10 hover:bg-white/15 text-white px-5 py-4 rounded-xl text-sm font-semibold transition-colors">
                   Advokat i naborett →
                 </Link>
-                <Link href="/advokat-privat/eiendom" className="flex-1 bg-white/10 hover:bg-white/15 text-white px-5 py-4 rounded-xl text-sm font-semibold transition-colors">
+                <Link href="/advokat-privat" className="flex-1 bg-white/10 hover:bg-white/15 text-white px-5 py-4 rounded-xl text-sm font-semibold transition-colors">
                   Eiendomsrett for privatpersoner →
                 </Link>
               </div>
