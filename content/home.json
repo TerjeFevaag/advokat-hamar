@@ -92,6 +92,12 @@
     "title": "Juridiske nyheter & innsikt",
     "items": [
       {
+        "date": "November 2026",
+        "title": "Naborett og nabotvist — hva har du rett til?",
+        "body": "Alt du bør vite om naborett i Norge: naboloven, grannegjerdeloven og de vanligste nabotvistene.",
+        "href": "/artikler/naborett-og-nabotvister"
+      },
+      {
         "date": "Mars 2026",
         "title": "Nye skatteregler for aksjeselskaper i 2026",
         "body": "En oversikt over de viktigste endringene i skattereglene som påvirker norske aksjeselskaper.",
@@ -102,12 +108,6 @@
         "title": "Slik planlegger du et vellykket generasjonsskifte",
         "body": "Tidlig planlegging er nøkkelen til et smidig generasjonsskifte i familiebedrifter.",
         "href": "/artikler/generasjonsskifte-familiebedrift"
-      },
-      {
-        "date": "Mars 2026",
-        "title": "Dine rettigheter ved mangler i boligkjøp",
-        "body": "Hva du kan kreve og hvilke frister som gjelder ved mangler i fast eiendom.",
-        "href": "/artikler/mangler-ved-boligkjop"
       }
     ]
   },
