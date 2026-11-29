@@ -82,5 +82,12 @@
     "prefix": "Vi bistår også arbeidsgivere og bedrifter med arbeidsrett.",
     "href": "/advokat-bedrift/naeringsliv/arbeidsrett",
     "linkText": "Les om arbeidsrett for bedrifter →"
-  }
+  },
+  "faq": [
+    { "question": "Hva kan jeg gjøre hvis jeg er blitt usaklig oppsagt?", "answer": "Dersom du mener oppsigelsen er usaklig, kan du kreve forhandlinger med arbeidsgiver innen to uker fra mottak av oppsigelsen. Dersom forhandlingene ikke fører frem, kan du reise søksmål innen åtte uker (erstatningskrav innen seks måneder). I søksmålsperioden har du rett til å stå i stillingen. En advokat kan hjelpe deg å vurdere styrken i saken og representere deg i forhandlinger og for retten." },
+    { "question": "Hva er formkravene for en gyldig oppsigelse?", "answer": "En oppsigelse skal være skriftlig, leveres personlig eller sendes rekommandert. Den skal inneholde informasjon om rett til å kreve forhandlinger, søksmålsfrister, rett til å stå i stillingen og hvem eventuelle krav skal rettes mot. En oppsigelse som ikke oppfyller formkravene kan kjennes ugyldig av domstolene. Du bør kontakte advokat umiddelbart dersom du mottar en oppsigelse." },
+    { "question": "Kan arbeidsgiver ensidig endre arbeidsvilkårene mine?", "answer": "Arbeidsgiver har en begrenset styringsrett — retten til å lede, fordele og kontrollere arbeidet. Vesentlige endringer i arbeidsforholdet, som redusert lønn, endret stilling eller endret arbeidssted, kan ikke gjøres ensidig og krever normalt ditt samtykke. I ytterste konsekvens kan arbeidsgiver si opp arbeidsavtalen og tilby ny ansettelse på endrede vilkår — men dette er en oppsigelse som kan angripes." },
+    { "question": "Hva er lovlig arbeidstid og reglene for overtid?", "answer": "Normal arbeidstid er 40 timer per uke (37,5 timer for skiftarbeid). Overtid er arbeid ut over dette og må være pålagt. Arbeidstaker kan ikke pålegges mer enn 10 timer overtid per uke, 25 timer per fire uker og 200 timer per år. Overtidstillegget er minimum 40 %. Mange tariffavtaler gir bedre rettigheter enn lovens minstekrav." },
+    { "question": "Dekker forsikringen min advokatutgifter i arbeidssaker?", "answer": "Mange innboforsikringer og fagforeningsmedlemskap inkluderer rettshjelp eller juridisk bistand ved arbeidsrettslige tvister. Det er verdt å sjekke vilkårene i forsikringsavtalen din og ta kontakt med din fagforening. Dekker ikke forsikringen, kan advokatkostnadene likevel være fradragsberettigede dersom saken gjelder skattepliktig inntekt." }
+  ]
 }

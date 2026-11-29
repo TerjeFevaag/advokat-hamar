@@ -90,5 +90,12 @@
     "prefix": "Vi bistår også næringsdrivende med plan- og bygningsrett.",
     "href": "/advokat-bedrift/eiendom/plan-og-bygningsrett",
     "linkText": "Les om plan- og bygningsrett for næringsliv →"
-  }
+  },
+  "faq": [
+    { "question": "Hva er kravene til nabovarsel i en byggesak?", "answer": "Nabovarsel skal sendes til alle naboer og gjenboere (berørte parter) minst to uker før søknaden sendes kommunen. Varslet skal inneholde søknadens innhold med tegninger og beskrivelse, slik at naboene kan vurdere tiltaket og eventuelt komme med merknader. Eventuelle merknader fra naboer skal vedlegges søknaden. Manglende nabovarsel er en saksbehandlingsfeil som kan medføre at tillatelsen bortfaller." },
+    { "question": "Kan jeg klage på en byggetillatelse som er gitt til naboen?", "answer": "Ja. Naboer og andre berørte parter har klageadgang på byggetillatelser. Klagefristen er tre uker fra du fikk kunnskap om vedtaket. Klagen sendes til kommunen, som kan omgjøre vedtaket eller sende klagen videre til statsforvalteren. For å ha klagerett må du ha en rettslig interesse — naboer vil normalt ha det. Ta kontakt med advokat for å vurdere grunnlaget." },
+    { "question": "Hva er dispensasjon fra reguleringsplanen?", "answer": "Dispensasjon er en tillatelse til å fravike gjeldende plan- og bygningslov eller reguleringsplan i et konkret tilfelle. Kommunen kan innvilge dispensasjon dersom hensynene bak bestemmelsen det dispenseres fra ikke blir vesentlig tilsidesatt, og fordelene er klart større enn ulempene. Dispensasjoner er skjønnsmessige, og det er ikke en rettighet å få innvilget — kommunens avgjørelse kan klages til statsforvalteren." },
+    { "question": "Hva skjer hvis jeg bygger uten tillatelse?", "answer": "Ulovlige byggetiltak kan medføre pålegg om retting eller riving, tvangsmulkt og eventuelt gebyr. I alvorlige tilfeller kan forholdet anmeldes. Kommunen har i utgangspunktet en plikt til å forfølge ulovligheter. Dersom tiltaket er søknadspliktig og kan godkjennes, kan du søke om ettergodkjenning — men det gir ikke immunitet mot sanksjoner for den perioden tiltaket var ulovlig." },
+    { "question": "Hva er fristen for å klage på et byggeavslag fra kommunen?", "answer": "Klagefristen på kommunale vedtak i plan- og bygningssaker er normalt tre uker fra du mottok vedtaket. Klagen sendes til kommunen, som vurderer saken på nytt. Dersom kommunen ikke omgjør vedtaket, sendes klagen videre til statsforvalteren. Det er viktig å overholde fristen — oversittelse kan medføre at klagen avvises. Ta kontakt med advokat for å vurdere klagegrunn." }
+  ]
 }

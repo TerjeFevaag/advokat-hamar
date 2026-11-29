@@ -94,5 +94,12 @@
     "prefix": "Vi bistår også næringsdrivende med leie av næringslokaler.",
     "href": "/advokat-bedrift/eiendom/husleierett",
     "linkText": "Les om husleierett for næringsliv →"
-  }
+  },
+  "faq": [
+    { "question": "Hva er maksimalt depositum ved leie av bolig?", "answer": "Husleieloven setter maksimalt depositum til seks ganger månedlig leie. Depositumet skal settes inn på en særskilt depositumskonto i leietakers navn — utleier kan ikke kreve kontanter eller overføring til sin egen konto. Utleier kan ikke bruke midlene uten leietakers samtykke eller avgjørelse fra husleietvistutvalget eller domstol." },
+    { "question": "Hva er oppsigelsesfristen i et leieforhold?", "answer": "Ved tidsbestemt leieavtale løper kontrakten til avtalt sluttdato uten mulighet for oppsigelse (med mindre annet er avtalt). Ved tidsubestemt leieavtale er den lovbestemte oppsigelsesfristen tre måneder fra utgangen av den måneden oppsigelsen fant sted. Leietaker kan ha kortere frist dersom dette er avtalt. Utleiers oppsigelsesrett er begrenset av husleielovens saklighetskrav." },
+    { "question": "Hva skjer hvis utleier ikke vil betale tilbake depositumet?", "answer": "Dersom utleier ikke frigir depositumet etter at leieforholdet er avsluttet, kan leietaker bringe saken inn for husleietvistutvalget (HTU) — et rimelig og raskt tvisteløsningsorgan. HTU kan pålegge utbetalingen. Utleier har normalt fem uker etter fraflytting til å fremme krav mot depositumet; etter det utbetales depositumet til leietaker." },
+    { "question": "Kan utleier si opp leieforholdet uten grunn?", "answer": "Nei. Utleier kan kun si opp et leieforhold etter husleielovens saklighetskrav: at utleier selv eller nær familie skal bruke boligen, at boligen skal rives eller bygges om, at leietaker har misligholdt kontrakten vesentlig, eller at det foreligger annen saklig grunn. En oppsigelse som ikke oppfyller disse kravene er ugyldig og kan kjennes ugyldig av husleietvistutvalget eller domstolen." },
+    { "question": "Hva er reglene for leiejustering?", "answer": "Husleieloven gir utleier rett til å justere leien i takt med konsumprisindeksen (KPI) én gang per år. I tillegg kan leien justeres til markedsleie med minst ett års varsel, men ikke oftere enn hvert tredje år. Leien kan aldri settes høyere enn markedsleie. For leietaker er det mulig å kreve nedsettelse til markedsleie på samme vilkår. Leieendringer skal varsles skriftlig." }
+  ]
 }

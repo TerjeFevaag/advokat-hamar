@@ -94,5 +94,12 @@
     "prefix": "Vi bistår også privatpersoner med husleierett og leieforhold.",
     "href": "/advokat-privat/eiendom/husleierett",
     "linkText": "Les om husleierett for privatpersoner →"
-  }
+  },
+  "faq": [
+    { "question": "Hva bør en næringsleiekontrakt inneholde?", "answer": "En solid næringsleiekontrakt bør regulere leieperiode og opsjoner, leiepris og indeksregulering (KPI), fordeling av drifts- og vedlikeholdskostnader, bruksformål og evt. ombyggingsadgang, depositumsvillår eller bankgaranti, tilbakelevering og opprydningsplikt, og misligholdsbeføyelser for begge parter. Mange konflikter i næringsleieforhold skyldes uklare kontrakter — invester i god kontraktsutforming fra start." },
+    { "question": "Hva er vanlig leietid i næringslokaler?", "answer": "Næringsleiekontrakter inngås typisk for 5–10 år med opsjon på forlengelse. Kortere leieavtaler gir fleksibilitet men svakere sikkerhet for begge parter. Utleier vil gjerne ha lange avtaler for å sikre avkastningen, mens leietaker ønsker fleksibilitet. For restauranter og detaljhandel er 5 år vanlig, mens kontorer og industribygg gjerne leies for 10 år." },
+    { "question": "Hva er KPI-regulering av leieprisen?", "answer": "De fleste næringsleiekontrakter regulerer leieprisen årlig i takt med konsumprisindeksen (KPI). Dette innebærer at leieprisen justeres prosentvis i samsvar med prisutviklingen — normalt én gang per år, gjerne 1. januar. Noen kontrakter regulerer ikke fullt (for eksempel 80 % av KPI-veksten). Partene kan også avtale markedsleieregulering ved lengre intervaller." },
+    { "question": "Hva skjer ved mislighold av næringsleiekontrakt?", "answer": "Ved leietakers mislighold — for eksempel manglende leiebetaling eller ulovlig fremleie — kan utleier heve kontrakten og kreve tvangsfravikelse ved namsmyndighetene. Heving krever vesentlig mislighold. Utleier har i tillegg krav på erstatning for leieinntekter som faller bort i gjenværende leieperiode, begrenset av tapsbegrensningsplikten. Advokat bør konsulteres umiddelbart." },
+    { "question": "Hva er reglene for tilbakelevering av næringslokaler?", "answer": "Leietaker plikter normalt å tilbakelevere lokalene i samme stand som ved overtakelse, med fratrekk for alminnelig slit og elde. Kontrakten kan stille strengere krav — for eksempel krav om å fjerne innredning og rydde til råbygg. Det er viktig med en god overleveringsprotokoll ved innflytting og utflytting. Uenighet om tilstandskravet er en av de vanligste årsakene til tvist ved leieforholdets avslutning." }
+  ]
 }

@@ -94,5 +94,12 @@
     "prefix": "Vi bistår også privatpersoner med plan- og bygningssaker.",
     "href": "/advokat-privat/eiendom/plan-og-bygningsrett",
     "linkText": "Les om plan- og bygningsrett for privatpersoner →"
-  }
+  },
+  "faq": [
+    { "question": "Hvem er ansvarlig søker i en byggesak?", "answer": "Ansvarlig søker er den som koordinerer søknadsprosessen overfor kommunen og er ansvarlig for at søknaden er komplett og korrekt. Det kan være et arkitektfirma, en entreprenør eller i noen tilfeller tiltakshaver selv. Ansvarlig søker er ansvarlig overfor bygningsmyndighetene, men dette fritar ikke tiltakshaver fra å påse at prosjektet er i samsvar med plan- og bygningsloven." },
+    { "question": "Hva er forskjellen på reguleringsplan og kommuneplan?", "answer": "Kommuneplanens arealdel er den overordnede, kommunedekkende planen som angir hvilke formål arealene kan benyttes til. Reguleringsplan er en detaljert plan for et avgrenset område og fastsetter mer konkret hva som kan bygges, høyder, utnyttelsesgrad og andre bestemmelser. Byggetillatelse gis i samsvar med gjeldende reguleringsplan, som eventuelt kan fravikes gjennom dispensasjon." },
+    { "question": "Hva er lovpålagt behandlingstid for byggesøknader?", "answer": "Kommunen er bundet av lovpålagte frister: normalt tre uker for søknader uten naboprotester og 12 uker for mer komplekse saker. Ved overskridelse av fristen har tiltakshaver rett til gebyrreduksjon. Kommunen kan forlenge fristen ved å be om tilleggsopplysninger, men fristforlengelsen er begrenset. Advokat kan bistå med å presse frem behandling dersom frister overskrides." },
+    { "question": "Kan kommunen ilegge tvangsmulkt for ulovlige byggetiltak?", "answer": "Ja. Plan- og bygningsloven gir kommunen hjemmel til å ilegge tvangsmulkt ved ulovlige tiltak eller manglende etterlevelse av pålegg. Tvangsmulkten løper normalt fra en satt frist til forholdet er rettet, og kan bli betydelig. Det er viktig å ta kontakt med advokat umiddelbart dersom du mottar varsel om tvangsmulkt, da det er en klageadgang til statsforvalteren." },
+    { "question": "Hva er reglene for bygging i strandsonen for næringsdrivende?", "answer": "100-metersbeltet langs sjø og vann er i utgangspunktet byggeforbudsone etter plan- og bygningsloven § 1-8. Dispensasjon fra forbudet kan innvilges dersom særlige grunner taler for det og nasjonale og regionale interesser ikke berøres vesentlig. For næringsdrivende er terskelen høy — kommunens skjønn er stort, og statsforvalteren fører streng kontroll. Tidlig juridisk rådgivning er avgjørende." }
+  ]
 }

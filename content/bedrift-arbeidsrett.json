@@ -82,5 +82,12 @@
     "prefix": "Vi bistår også privatpersoner med arbeidsrettslige spørsmål.",
     "href": "/advokat-privat/arbeid-skatt-og-erstatning/arbeidsrett",
     "linkText": "Les om arbeidsrett for privatpersoner →"
-  }
+  },
+  "faq": [
+    { "question": "Hva er kravene til en saklig oppsigelse?", "answer": "En oppsigelse må være saklig begrunnet i virksomhetens, arbeidsgivers eller arbeidstakers forhold, jf. arbeidsmiljøloven § 15-7. Saklighetskravet innebærer at det må foreligge en reell og tilstrekkelig begrunnelse. Ved oppsigelse begrunnet i arbeidstakers forhold — som ordrenekt, mislighold eller samarbeidsproblemer — skal det gjennomføres et drøftingsmøte med arbeidstaker før beslutning fattes." },
+    { "question": "Kan jeg avslutte et arbeidsforhold i prøvetiden?", "answer": "Ja, i prøvetiden (maks seks måneder) er oppsigelsesfristen normalt 14 dager, og saklighetskravet er noe lavere enn etter prøvetidens utløp. Arbeidsgiver kan si opp på grunn av arbeidstakers tilpasning til arbeidet, faglig dyktighet og pålitelighet. Oppsigelse kan likevel ikke være vilkårlig — det må foreligge en konkret og etterprøvbar begrunnelse." },
+    { "question": "Hva er reglene for permittering?", "answer": "Permittering kan benyttes ved midlertidig arbeidsmangel eller andre saklige driftsårsaker. Arbeidsgiver betaler lønn i en arbeidsgiverperiode (normalt 10 arbeidsdager), deretter overtar NAV. Permittering må varsles minst 14 dager i forveien — ved uforutsette hendelser kan fristen reduseres til to dager. Kravet om saklig grunn gjelder også ved permittering." },
+    { "question": "Hvordan gjennomfører jeg en lovlig nedbemanning?", "answer": "Ved nedbemanning skal arbeidsgiver foreta en forsvarlig utvelgelsesprosess. Utvalgskretsen må defineres, og utvelgelseskriterier som ansiennitet, kompetanse og sosiale hensyn skal vektlegges. Det skal holdes drøftingsmøter med tillitsvalgte og berørte arbeidstakere. Brudd på prosessen kan gjøre oppsigelsene ugyldige og medføre erstatningsansvar." },
+    { "question": "Hva er forskjellen mellom oppsigelse og avskjed?", "answer": "Oppsigelse avslutter arbeidsforholdet etter oppsigelsesfristen og krever saklig grunn. Avskjed er en øyeblikkelig fratreden uten oppsigelsestid og krever at arbeidstaker har gjort seg skyldig i grovt pliktbrudd eller annet vesentlig mislighold. Avskjed er et strengt virkemiddel — feil bruk kan gi rett til erstatning og i noen tilfeller gjeninnsetning." }
+  ]
 }

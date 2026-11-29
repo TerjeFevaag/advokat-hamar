@@ -82,5 +82,12 @@
     "prefix": "Vi bistår også privatpersoner med skatterettslige spørsmål.",
     "href": "/advokat-privat/arbeid-skatt-og-erstatning/skatterett",
     "linkText": "Les om skatterett for privatpersoner →"
-  }
+  },
+  "faq": [
+    { "question": "Hva er forskjellen mellom enkeltpersonforetak og AS skattemessig?", "answer": "I et enkeltpersonforetak skattlegges all inntekt som personinntekt — alminnelig inntekt og trygdeavgift, og eventuelt toppskatt. I et aksjeselskap skattlegges selskapsoverskuddet med 22 %, og utbytte til aksjonær beskattes i tillegg etter aksjonærmodellen. For høy inntekt kan AS-modellen gi en skattefordel dersom overskudd holdes tilbake i selskapet." },
+    { "question": "Hva er aksjonærmodellen og utbytteskatt?", "answer": "Aksjonærmodellen innebærer at utbytte som overstiger skjermingsfradraget skattlegges hos aksjonæren med 37,84 % (2024). Skjermingsfradraget beregnes ut fra aksjonærens kostpris på aksjene multiplisert med en skjermingsrente fastsatt av Skatteetaten hvert år. Utbytte under skjermingsfradraget er skattefritt." },
+    { "question": "Hva skjer hvis Skatteetaten avdekker feil i næringsoppgaven?", "answer": "Skatteetaten kan endre skattevedtaket og ilegge tilleggsskatt. Normalsatsen er 20 % av skatten på det feilaktige beløpet, men kan øke til 40–60 % ved grove feil. Frivillig retting — å ta kontakt med Skatteetaten på eget initiativ — kan gi bortfall av tilleggsskatt. Ta kontakt med advokat umiddelbart dersom du mottar varsel om endring." },
+    { "question": "Kan næringsdrivende kreve fradrag for tap på fordringer?", "answer": "Ja, tap på utestående fordringer i næringsvirksomhet er som hovedregel fradragsberettiget, men det kreves at fordringen er endelig konstatert tapt. For fordringer mellom nærstående og konsernfordringer gjelder særlige begrensninger. Tidspunktet for fradragsføringen og dokumentasjonen er avgjørende og bør vurderes med advokat." },
+    { "question": "Hva er fritaksmetoden for aksjeselskaper?", "answer": "Fritaksmetoden gjør at aksjeselskaper i Norge som eier minst 10 % av aksjene i et annet selskap hjemmehørende i EØS, normalt er fritatt for skatt på utbytte og gevinst ved salg av aksjer. Metoden hindrer kjedebeskatning innad i konserner. Den gjelder ikke fullt ut for investeringer i lavskatteland utenfor EØS, og det er viktig å vurdere dette ved internasjonale strukturer." }
+  ]
 }

@@ -74,5 +74,12 @@
     "prefix": "Vi bistår også næringsdrivende og selskaper med skatterett.",
     "href": "/advokat-bedrift/naeringsliv/skatt-naeringsdrivende",
     "linkText": "Les om skatterett for næringsdrivende →"
-  }
+  },
+  "faq": [
+    { "question": "Kan jeg klage på skatteoppgjøret mitt?", "answer": "Ja. Du kan klage til Skatteklagenemnda innen seks uker fra du mottok skatteoppgjøret. Klagen skal sendes til Skatteetaten, som først vurderer saken på nytt. Dersom Skatteetaten ikke omgjør vedtaket, sendes klagen videre til nemnda. Det er lurt å kontakte advokat tidlig — en godt begrunnet klage øker sjansene for medhold." },
+    { "question": "Er arvemidler skattepliktige i Norge?", "answer": "Norge avskaffet arveavgiften i 2014. Arv er dermed ikke skattepliktig ved mottak. Imidlertid videreføres arvingens inngangsverdi (skattemessig kostpris) fra den avdøde, noe som kan gi en latent skatteplikt ved fremtidig salg av for eksempel aksjer eller eiendom. Planlegges salg av arvede eiendeler bør den skattemessige situasjonen vurderes." },
+    { "question": "Hva er fristen for å klage på et skattevedtak?", "answer": "Klagefristen er normalt seks uker fra du fikk vedtaket. I noen tilfeller kan det søkes om utsatt frist dersom det er gode grunner til det. Husk at fristen løper selv om du ikke har mottatt brev — sjekk Altinn og skattemeldingen din aktivt. Oversittelse av klagefristen kan medføre at klagen avvises." },
+    { "question": "Hva skjer hvis jeg ikke har betalt nok skatt?", "answer": "Dersom du har betalt for lite skatt, vil du få et restskattekrav som normalt forfaller 20. august (eller 24. september for et beløp over kr 1 000). Det påløper renter fra 1. januar i ligningsåret. Dersom feilen skyldes feilaktige opplysninger, kan Skatteetaten ilegge tilleggsskatt. Ta kontakt med advokat dersom beløpet er stort eller skyldes uklarhet om skatteplikt." },
+    { "question": "Kan jeg selge boligen min skattefritt?", "answer": "Ja, gevinst ved salg av primærbolig er skattefri dersom du har eid boligen i minst ett år og bodd der i minst ett av de to siste årene før salget. For sekundærbolig og fritidsbolig gjelder egne regler — gevinst ved salg av fritidsbolig er skattefri etter fem års eierskap og fem års bruk. Selges boligen med tap, er tapet fradragsberettiget etter de samme kriteriene." }
+  ]
 }

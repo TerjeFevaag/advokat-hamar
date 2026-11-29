@@ -82,5 +82,12 @@
     "prefix": "Vi bistår også bedrifter og næringsdrivende med erstatningsrett.",
     "href": "/advokat-bedrift/naeringsliv/erstatningsrett",
     "linkText": "Les om erstatningsrett for næringsliv →"
-  }
+  },
+  "faq": [
+    { "question": "Hva er vilkårene for å ha krav på erstatning?", "answer": "De tre grunnvilkårene for erstatning er: ansvarsgrunnlag (noen er rettslig ansvarlig), årsakssammenheng (den ansvarsbetingende handlingen forårsaket skaden) og et dokumentert økonomisk tap. Alle tre vilkårene må være oppfylt. Du har bevisbyrden for at skaden har skjedd og at de andre har vært ansvarlig — en advokat kan hjelpe deg med å dokumentere og fremme kravet." },
+    { "question": "Hva kan jeg kreve erstatning for etter en personskade?", "answer": "Ved personskade kan du kreve erstatning for tapt inntekt (inkludert fremtidig inntektstap), merutgifter til behandling, hjelpemidler og tilpasning av bolig, og eventuelt ménerstatning (for varig og betydelig medisinsk invaliditet). Erstatningen skal sette deg i samme økonomiske stilling som om skaden ikke hadde skjedd. Ménerstatning er en kompensasjon for ikke-økonomisk tap uavhengig av faktisk inntektstap." },
+    { "question": "Hva er ménerstatning og hvem kan få det?", "answer": "Ménerstatning er en kompensasjon for varig og betydelig skade av medisinsk art — det vil si en medisinsk invaliditetsgrad på minst 15 %. Den dekker selve funksjonstapet som rammer din livsutfoldelse, uavhengig av om det medfører økt arbeidsevne. Størrelsen beregnes etter standardiserte tabeller basert på invaliditetsgrad og alder. Invaliditetsgraden fastsettes av en spesialist." },
+    { "question": "Hva er foreldelsesfristen for erstatningskrav?", "answer": "Den alminnelige foreldelsesfristen er tre år fra du fikk eller burde ha fått kunnskap om skaden og den ansvarlige. For personskader er fristen tre år fra skadelidtes kunnskap, men aldri mer enn 20 år fra skadevoldende handlingen. Ved skade som ikke ble oppdaget med en gang — for eksempel en yrkessykdom — løper fristen fra oppdagelsestidspunktet. Ikke vent med å ta kontakt." },
+    { "question": "Dekker forsikringen min advokatutgiftene i erstatningssaker?", "answer": "Mange innbo- og ulykkesforsikringer inneholder rettshjelpsforsikring som dekker advokatutgifter i erstatningssaker. Dekningsbeløpet er typisk 100 000–200 000 kr med en egenandel. Bilansvarsforsikringen kan dekke utgifter ved trafikkulykker. Ta kontakt med forsikringsselskapet tidlig i prosessen — og kontakt en advokat for å kartlegge hva som dekkes i din situasjon." }
+  ]
 }

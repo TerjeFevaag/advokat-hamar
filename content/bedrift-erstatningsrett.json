@@ -86,5 +86,12 @@
     "prefix": "Vi bistår også privatpersoner med erstatningskrav.",
     "href": "/advokat-privat/arbeid-skatt-og-erstatning/erstatningsrett",
     "linkText": "Les om erstatningsrett for privatpersoner →"
-  }
+  },
+  "faq": [
+    { "question": "Hva er produktansvar og hvem er ansvarlig?", "answer": "Produktansvar er objektivt ansvar for skade påført av et produkts feil, hjemlet i produktansvarsloven. Produsenten er primæransvarlig, men importør og forhandler kan også holdes ansvarlig. Bedrifter som leverer mangelfulle produkter som forvolder skade på person eller annen eiendom enn selve produktet, kan bli erstatningsansvarlige uten krav om skyld." },
+    { "question": "Hva er forskjellen mellom kontraktsansvar og utenomkontraktuelt ansvar?", "answer": "Kontraktsansvar oppstår når en part misligholder en kontrakt — for eksempel ved forsinket levering, mangler eller avtalestrid. Utenomkontraktuelt ansvar (erstatning utenfor kontrakt) oppstår når noen volder skade uten at det foreligger en kontrakt mellom partene, typisk ved skadegjørende handlinger eller unnlatelser. Bevisbyrde, foreldelse og erstatningsutmåling kan variere mellom de to regimene." },
+    { "question": "Hva er styremedlemmers personlige erstatningsansvar?", "answer": "Styremedlemmer kan holdes personlig erstatningsansvarlig dersom de forsettlig eller uaktsomt har påført selskapet, aksjonærene eller tredjemann tap — for eksempel ved å unnlate å kalle inn til generalforsamling ved tap av egenkapital, eller ved å godkjenne ulovlige transaksjoner. Ansvaret er individuelt og krever konkret skyld. Styreansvarsforsikring er anbefalt for alle styremedlemmer." },
+    { "question": "Kan et selskap kreve erstatning for tapt fortjeneste?", "answer": "Ja, tapt fortjeneste er erstatningsrettslig relevant dersom det foreligger ansvarsgrunnlag, årsakssammenheng og at tapet er adekvat — altså påregnelig som følge av den skadevoldende handlingen. Dokumentasjonskravet er høyt: det må sannsynliggjøres at fortjenesten ville ha blitt realisert, og at tapet ikke ville ha oppstått uansett. En advokat kan hjelpe med å bygge opp kravet." },
+    { "question": "Hva er reklamasjonsfristen ved kontraktsbrudd mellom bedrifter?", "answer": "Kjøpsloven og de fleste standardkontrakter stiller krav om reklamasjon innen rimelig tid etter at mangelen ble oppdaget eller burde ha blitt oppdaget. I tillegg gjelder en absolutt reklamasjonsfrist på to år (fem år for varer som er ment å vare vesentlig lenger). Passerer reklamasjonsfristen uten at krav er fremsatt, mister kjøper normalt kravet — uavhengig av mangelens omfang." }
+  ]
 }
