@@ -16,6 +16,18 @@ export default function NaborettPage() {
     <>
       <Navigation darkHero />
         <ServiceJsonLd path="/advokat-privat/eiendom/naborett" title="Naborett" topics={pageData.topics} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: pageData.faq.map(item => ({
+              '@type': 'Question',
+              name: item.question,
+              acceptedAnswer: { '@type': 'Answer', text: item.answer },
+            })),
+          })}}
+        />
       <main>
         {/* Hero */}
         <section className="relative bg-navy pt-36 pb-28 px-8 md:px-20 overflow-hidden">
@@ -98,6 +110,34 @@ export default function NaborettPage() {
                   <h3 className="font-serif text-xl font-bold text-navy mb-3 relative">{topic.name}</h3>
                   <p className="text-gray-500 text-sm leading-relaxed relative">{topic.body}</p>
                 </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className="py-24 px-8 md:px-20 bg-cream border-b border-gold/15">
+          <div className="max-w-4xl mx-auto">
+            <div className="flex items-center gap-3 text-gold text-xs font-bold uppercase tracking-[0.2em] mb-5">
+              <span className="w-10 h-px bg-gold block" />
+              Ofte stilte spørsmål
+            </div>
+            <h2 className="font-serif text-[clamp(1.75rem,3vw,2.75rem)] font-bold text-navy leading-tight mb-10">
+              Spørsmål om naborett og nabotvister
+            </h2>
+            <div className="space-y-4">
+              {pageData.faq.map((item, i) => (
+                <details key={i} className="group bg-white rounded-2xl border border-gray-100 hover:border-gold/40 transition-colors duration-300">
+                  <summary className="flex items-center justify-between gap-4 px-8 py-6 cursor-pointer list-none">
+                    <h3 className="font-serif text-lg font-bold text-navy group-open:text-gold transition-colors duration-200">{item.question}</h3>
+                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-cream flex items-center justify-center text-gold group-open:rotate-45 transition-transform duration-300">
+                      <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v16m8-8H4" />
+                      </svg>
+                    </span>
+                  </summary>
+                  <p className="px-8 pb-6 text-gray-500 leading-relaxed">{item.answer}</p>
+                </details>
               ))}
             </div>
           </div>

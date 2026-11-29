@@ -1,7 +1,7 @@
 ﻿{
   "meta": {
-    "title": "Advokat Naborett Hamar | Holthe & Co AS",
-    "description": "Advokat i naborett i Hamar. Grensedisputter, nabotvister og servitutter. Holthe & Co AS løser naborettlige konflikter effektivt."
+    "title": "Advokat Naborett og Nabotvister Hamar | Holthe & Co AS",
+    "description": "Erfaren advokat i naborett og nabotvister i Hamar. Vi bistår med grensedisputter, nabotvister, gjerder og servitutter. Ta kontakt for en uforpliktende samtale."
   },
   "hero": {
     "tag": "Eiendom",
@@ -20,10 +20,34 @@
     "title": "Erfaren hjelp i nabokonflikter og nabotvister",
     "paragraphs": [
       "Som advokat i naborett i Hamar bistår Holthe & Co med å løse nabokonflikter og nabotvister effektivt. Har det oppstått en tvist med naboen? Ofte vil loven si noe om hvem som har rett — andre ganger kreves det forhandlingsmøter for å komme frem til en minnelig løsning.",
-      "Advokatfirma Holthe & Co forsøker alltid å løse saken på et så tidlig tidspunkt som mulig. Advokat Holthe har god kompetanse og erfaring innenfor naborett og har håndtert et bredt spekter av nabotvister gjennom mange år.",
-      "Advokatfirma Holthe & Co AS har kontor i Hamar og utfører advokattjenester over hele Norge."
+      "Naboretten reguleres primært av naboloven (grannelova) av 1961, som setter grenser for hva naboer kan gjøre på sin egen eiendom når det påvirker naboeiendommen. Loven forbyr blant annet tiltak som påfører naboen urimelige ulemper i form av støy, lukt, støv eller innsyn. I tillegg regulerer grannegjerdeloven rettigheter og plikter knyttet til gjerdehold mellom naboer.",
+      "Advokatfirma Holthe & Co forsøker alltid å løse saken på et så tidlig tidspunkt som mulig — gjerne gjennom direkte forhandlinger eller mekling — men er fullt beredt til å prosedere saken for domstolene om nødvendig. Advokat Holthe har god kompetanse og erfaring innenfor naborett og har håndtert et bredt spekter av nabotvister gjennom mange år.",
+      "En nabotvist kan raskt bli kostbar og belastende hvis den ikke håndteres riktig fra starten. Vår erfaring er at tidlig juridisk bistand ofte fører til raskere og rimeligere løsninger. Vi vurderer saken din, avklarer dine rettigheter og gir deg et klart bilde av hvilke muligheter du har — før du tar det neste steget.",
+      "Advokatfirma Holthe & Co AS har kontor i Hamar og bistår klienter i Innlandet og over hele Norge med naborettslige spørsmål."
     ]
   },
+  "faq": [
+    {
+      "question": "Hva er naborett?",
+      "answer": "Naborett er det rettsområdet som regulerer forholdet mellom naboeiendommer. Det handler om hva en grunneier kan og ikke kan gjøre på sin eiendom når det påvirker naboen. Naboloven (grannelova) er den sentrale loven, og den forbyr blant annet tiltak som medfører urimelige ulemper for naboen — som støy, lukt, innsyn eller skygge."
+    },
+    {
+      "question": "Hva gjør jeg hvis naboen gjør noe ulovlig?",
+      "answer": "Første steg er å forsøke en dialog med naboen. Dersom dette ikke fører frem, bør du kontakte en advokat med erfaring i naborett. En advokat kan vurdere om naboen faktisk bryter loven, sende formell klage eller varsel på dine vegne, og om nødvendig begjære midlertidig forføyning eller reise sak for domstolene. Ta kontakt med oss for en vurdering av din situasjon."
+    },
+    {
+      "question": "Hva koster det å bruke advokat i en nabotvistag?",
+      "answer": "Kostnadene varierer med sakens kompleksitet. Mange nabosaker løses gjennom noen timers rådgiving og én til to forhandlingsrunder, som holder kostnadene nede. Er saken mer kompleks og ender i retten, øker kostnadene tilsvarende. Husk at den tapende part i retten som regel må dekke motpartens sakskostnader. Mange forsikringer — særlig innbo- og villaforsikring — dekker advokatutgifter i nabosaker. Vi hjelper deg med å avklare om du har slik dekning."
+    },
+    {
+      "question": "Kan jeg kreve erstatning av naboen?",
+      "answer": "Ja, dersom naboen har påført deg et økonomisk tap gjennom ulovlige eller naborettsstridige handlinger, kan du ha krav på erstatning. Naboloven gir hjemmel for erstatning ved urimelige ulemper, og det kan også være aktuelt å kreve retting — altså at naboen fjerner eller stanser det ulovlige tiltaket. En advokat kan vurdere om vilkårene for erstatning er oppfylt i din sak."
+    },
+    {
+      "question": "Dekker forsikringen min advokatutgiftene?",
+      "answer": "Mange innbo- og villaforsikringer inkluderer rettshjelpdekning, som kan dekke store deler av advokatutgiftene i en nabotvistag — typisk opp til 100 000 kroner med en egenandel. Det er verdt å sjekke vilkårene i din forsikring. Vi hjelper deg gjerne med å tolke forsikringsvilkårene og avklare om du har krav på rettshjelp."
+    }
+  ],
   "topics": [
     {
       "name": "Garasjeplasser",
