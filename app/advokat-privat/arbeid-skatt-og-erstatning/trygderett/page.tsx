@@ -136,6 +136,7 @@ export default function TrygderettPage() {
                         <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v16m8-8H4" />
                       </svg>
                     </span>
+                  </summary>
                   <p className="px-8 pb-6 text-gray-500 leading-relaxed">{item.answer}</p>
                 </details>
               ))}
