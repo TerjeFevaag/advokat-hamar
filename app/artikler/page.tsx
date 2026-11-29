@@ -32,6 +32,13 @@ const articles = [
     body: 'Hva du kan kreve og hvilke frister som gjelder ved mangler i fast eiendom. Om reklamasjon, prisavslag og heving.',
     href: '/artikler/mangler-ved-boligkjop',
   },
+  {
+    date: 'November 2026',
+    tag: 'Naborett & Eiendom',
+    title: 'Naborett og nabotvist — hva har du rett til?',
+    body: 'Alt du bør vite om naborett i Norge: naboloven, grannegjerdeloven, de vanligste nabotvistene og når det lønner seg å kontakte advokat.',
+    href: '/artikler/naborett-og-nabotvister',
+  },
 ]
 
 export default function ArtiklerPage() {
