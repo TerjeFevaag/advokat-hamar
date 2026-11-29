@@ -58,7 +58,7 @@
     "columns": {
       "tjenester": [
         { "label": "Selskapsrett", "href": "/advokat-bedrift/naeringsliv/selskapsrett" },
-        { "label": "Skatterett", "href": "/advokat-privat/skatterett" },
+        { "label": "Skatterett", "href": "/advokat-privat/arbeid-skatt-og-erstatning/skatterett" },
         { "label": "Arbeidsrett", "href": "/advokat-bedrift/naeringsliv/arbeidsrett" },
         { "label": "Eiendomsrett", "href": "/advokat-bedrift/eiendom/mangler-ved-fast-eiendom" },
         { "label": "Arv og Skifte", "href": "/advokat-privat/familie-og-arv/arv-og-skifte" },
