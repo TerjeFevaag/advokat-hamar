@@ -24,6 +24,17 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'advokat-hamar.vercel.app' }],
+        destination: 'https://advokat-hamar.no/:path*',
+        permanent: true,
+      },
+      {
+        source: '/favicon.ico',
+        destination: '/icon.png',
+        permanent: true,
+      },
+      {
         source: '/advokat-privat/skatterett',
         destination: '/advokat-privat/arbeid-skatt-og-erstatning/skatterett',
         permanent: true,
